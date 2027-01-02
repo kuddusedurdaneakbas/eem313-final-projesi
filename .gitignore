@@ -1,0 +1,4 @@
+.venv/
+*.pt
+laptop/config_local.py
+__pycache__/
